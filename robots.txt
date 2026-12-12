@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jiuxihu3.github.io/wangyeguanwa/sitemap.xml
